@@ -1,11 +1,8 @@
 const mongoose = require("mongoose");
 const dotenv = require("dotenv");
+const path = require('path');
 
-
-
-
-dotenv.config();   // loads .env
-
+dotenv.config({ path: path.join(__dirname, '../../.env') });   // loads .env from backend root
 
 const connectDB = async () => {
   try {
